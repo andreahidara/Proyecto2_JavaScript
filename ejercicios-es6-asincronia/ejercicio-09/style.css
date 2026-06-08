@@ -1,0 +1,45 @@
+body {
+    font-family: 'Inter', system-ui, sans-serif;
+    background-color: #e53935; /* Rojo Pokédex */
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.pokemon-card {
+    background-color: #ffffff;
+    border-radius: 20px;
+    padding: 30px;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.3);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 320px;
+    height: 420px;
+    transition: transform 0.3s ease;
+    border: 8px solid #333; /* Borde estilo consola */
+}
+
+.pokemon-card:hover {
+    transform: translateY(-10px);
+}
+
+h1 {
+    margin-top: 10px;
+    color: #333;
+    font-size: 2.2rem;
+    text-align: center;
+    text-transform: capitalize;
+    letter-spacing: 2px;
+}
+
+.random-image {
+    width: 250px;
+    height: 250px;
+    object-fit: contain;
+    margin-top: auto;
+    margin-bottom: 20px;
+    filter: drop-shadow(5px 10px 15px rgba(0,0,0,0.4));
+}
