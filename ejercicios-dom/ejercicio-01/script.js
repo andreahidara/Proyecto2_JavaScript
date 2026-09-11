@@ -7,7 +7,6 @@ const pilladoH1 = document.querySelector('#pillado');
 console.log("1.2 H1:", pilladoH1);
 
 // 1.3 Usa querySelector para mostrar por consola todos los p
-// Nota: para "todos" usamos querySelectorAll
 const allParagraphs = document.querySelectorAll('p');
 console.log("1.3 Todos los <p>:", allParagraphs);
 

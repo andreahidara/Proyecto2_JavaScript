@@ -8,7 +8,6 @@ const toys = [
     {id: 71, name: 'Sylvanian Families - Familia gato'}
 ];
 
-// Opción recomendada: crear un array nuevo con los que NO incluyen la palabra
 const toysWithoutGato = [];
 for (const toy of toys) {
   if (!toy.name.includes("gato")) {

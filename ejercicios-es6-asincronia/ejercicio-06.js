@@ -17,7 +17,6 @@ console.log("6.1 Suma total de notas:", totalScore);
 
 // 6.2 Dado el mismo array, haz una suma de todos las notas de los examenes de los alumnos que esten aprobados usando la función .reduce().
 const totalApprovedScore = exams.reduce((acc, exam) => {
-    // Asumimos que aprobado es >= 5
     if (exam.score >= 5) {
         return acc + exam.score;
     }

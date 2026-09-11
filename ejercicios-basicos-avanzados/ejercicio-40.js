@@ -27,6 +27,5 @@ function removeItem(array, text) {
   return array;
 }
 
-// Pasamos una copia para no modificar el original al probar
 console.log("Array sin Leia:", removeItem([...mainCharacters], "Leia"));
 console.log("Array sin Luke:", removeItem([...mainCharacters], "Luke"));

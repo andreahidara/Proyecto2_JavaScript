@@ -43,7 +43,6 @@ nodesToRemove.forEach(node => node.remove());
 const allDivs = document.querySelectorAll("div");
 const pInMiddle = document.createElement("p");
 pInMiddle.textContent = "Voy en medio!";
-// allDivs[0] y allDivs[1] corresponden a los dos primeros divs del HTML base
 document.body.insertBefore(pInMiddle, allDivs[1]);
 
 // 2.9 Inserta p con el texto 'Voy dentro!', dentro de todos los div con la clase .fn-insert-here

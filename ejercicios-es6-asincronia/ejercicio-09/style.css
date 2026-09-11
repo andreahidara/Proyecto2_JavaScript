@@ -1,6 +1,6 @@
 body {
     font-family: 'Inter', system-ui, sans-serif;
-    background-color: #e53935; /* Rojo Pokédex */
+    background-color: #e53935;
     margin: 0;
     display: flex;
     justify-content: center;
@@ -19,7 +19,7 @@ body {
     width: 320px;
     height: 420px;
     transition: transform 0.3s ease;
-    border: 8px solid #333; /* Borde estilo consola */
+    border: 8px solid #333;
 }
 
 .pokemon-card:hover {

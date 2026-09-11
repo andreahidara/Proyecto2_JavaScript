@@ -33,7 +33,6 @@ console.log("4.4 Streamers con 'u':", uStreamers);
 const legendsStreamers = streamers2
   .filter(s => s.gameMorePlayed.includes('Legends'))
   .map(s => {
-    // Clonamos el objeto para no mutar el original
     const copy = {...s};
     if (copy.age > 35) {
       copy.gameMorePlayed = copy.gameMorePlayed.toUpperCase();
